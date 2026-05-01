@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.SimuladorFreelance" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/azul_principal</item>
+    </style>
+
+    <style name="Theme.SimuladorFreelance" parent="Base.Theme.SimuladorFreelance" />
+</resources>

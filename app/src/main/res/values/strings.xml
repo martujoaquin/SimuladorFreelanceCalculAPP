@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">CalculAPP</string>
+
+    <!-- TEXTOS DEL FORMULARIO -->
+    <string name="title_app">Cotizá tu proyecto</string>
+    <string name="label_name">Nombre del proyecto:</string>
+    <string name="hint_name">Ej.: App de pedidos </string>
+    <string name="label_hourly_rate">Valor de la hora:</string>
+    <string name="hint_hourly_rate">Ej.: 1500</string>
+    <string name="label_complexity">Complejidad:</string>
+    <string name="complexity_low">Baja</string>
+    <string name="complexity_medium">Media</string>
+    <string name="complexity_high">Alta</string>
+    <string name="text_urgent">¿El proyecto es urgente?</string>
+    <string name="btn_project">CALCULAR PRESUPUESTO</string>
+
+    <!--  TEXTOS ERROR  -->
+    <string name="error_empty_name">Ingresa el nombre de tu proyecto</string>
+    <string name="error_empty_rate">Ingresa el valor de la hora</string>
+    <string name="error_invalid_rate">Ingresa un valor de hora valido</string>
+
+    <!--  TEXTOS DEL PROYECTO  -->
+    <string name="title_project_app">Resumen del presupuesto</string>
+    <string name="btn_back">VOLVER A CALCULAR</string>
+    <string name="costo_total">COSTO TOTAL</string>
+
+</resources>
